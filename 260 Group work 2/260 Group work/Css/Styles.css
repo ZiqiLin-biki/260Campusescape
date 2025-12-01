@@ -1,0 +1,130 @@
+@font-face {
+    font-family: 'bitcount_grid_single_inkRg';
+    src: url('bitcountgridsingleink-variablefont_crsvelshelxpszp1szp2xpn1xpn2ypn1ypn2slntwght-webfont.woff2') format('woff2'),
+         url('bitcountgridsingleink-variablefont_crsvelshelxpszp1szp2xpn1xpn2ypn1ypn2slntwght-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Times New Roman", sans-serif;
+}
+
+/* The Whole Page*/
+body {
+  background-color: #3b2f23;  
+  color: #1f160f;
+}
+
+/* Header Section */
+header {
+  background-color: #2a1d12;
+  padding: 16px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 50px;
+  color: #d6c2a1;
+  margin-bottom: 8px;
+  font-family: 'bitcount_grid_single_inkRg', Times New Roman, sans-serif;
+}
+
+/* Home */
+nav a {
+  display: inline-block;
+  padding: 6px 16px;
+  text-decoration: none;
+  color: #2a1d12;
+  background-color: #b08968;
+  border-radius: 16px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  background-color: #9c6f44;
+}
+
+/* Main Content */
+main {
+  max-width: 800px;
+  margin: 30px auto;
+  background-color: #d6c2a1;   
+  padding: 22px;
+  border-radius: 12px;
+}
+
+/* Section Title */
+main h2 {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 16px;
+  color: #2a1d12;
+}
+
+/* Section words */
+main p {
+  line-height: 1.7;
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #1f160f;
+}
+
+/* img */
+.campus-img {
+  display: block;
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 15px auto 25px;
+  box-shadow: 0 0 12px #2a1d12;
+  transition: transform 0.3s ease;
+}
+
+.campus-img.zoomed {
+  transform: scale(1.2);
+}
+
+.Ending-img {
+  display: block;
+  width: 80%;          
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 20px auto 30px;
+  box-shadow: 0 0 14px #2a1d12;
+  transition: transform 0.3s ease;
+}
+
+.Ending-img.zoomed {
+  transform: scale(1.2);
+}
+
+.choice-card {
+  display: block;
+  width: 70%;
+  margin: 10px auto;
+  padding: 10px 15px;
+  text-align: center;
+  text-decoration: none;
+  background-color: #b08968;
+  color: #2a1d12;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+.choice-card.pressed {
+  transform: scale(0.97);
+}
+
+.choice-card:hover {
+  background-color: #9c6f44;
+}
